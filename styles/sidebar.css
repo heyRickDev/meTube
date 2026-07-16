@@ -1,0 +1,44 @@
+
+
+.main__aside {
+    padding: 1.2rem 0 1.2rem 1.2rem;
+    max-height: 100vh;
+    scrollbar-width: none;
+    overflow-y: auto;
+}
+.main__aside:hover {
+    scrollbar-width: thin;
+}
+.category-title{
+    font-size: 1.6rem;
+}
+.arrowitem {
+    width: 1.5rem;
+    margin-right: 1rem;
+}
+.title-nobutton {
+    margin: 1rem;
+}
+.side-buttons{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+    padding: 0.5rem 1.2rem;
+    border-radius: 1rem;
+}
+.side-buttons:hover {
+    background-color: #F2F2F2;
+}
+.subscription img {
+    border-radius: 2rem;
+}
+.side-home {
+    padding-bottom: 1.2rem;
+}
+.divider {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1)
+}
+.margin-sidebarcategories {
+    padding: 1.2rem 0;
+}
