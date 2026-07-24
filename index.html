@@ -1,11 +1,463 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles/reset.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/sidebar.css" />
+    <link rel="stylesheet" href="./styles/main.css" />
+    <title>Clone-youtube</title>
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="home">
+          <button class="hamburguermenu-button">
+            <img
+              src="./assets/header/hamburguerMenu.svg"
+              alt="Hamburguer Menu"
+            />
+          </button>
+          <div class="ytlogo">
+            <img src="./assets/header/youtube.svg" alt="" />
+            <span>BR</span>
+          </div>
+        </div>
+        <div class="centerdiv">
+          <div class="searchitems">
+            <input class="searchinput" type="text" placeholder="Search" />
+            <button class="searchitem-keyboard">
+              <img src="./assets/header/keyboard.png" alt="" />
+            </button>
+          </div>
+          <button class="search-button">
+            <img src="./assets/header/search.svg" alt="" />
+          </button>
+          <button class="mic-button">
+            <img src="./assets/header/microfone.svg" alt="" />
+          </button>
+        </div>
+        <div class="user-div">
+          <button class="create-button">
+            <img src="./assets/header/plus.svg" alt="" />
+            <span>Create</span>
+          </button>
+          <button class="bell-button">
+            <img src="./assets/header/bell.svg" alt="" />
+          </button>
+          <button class="user-button">
+            <img
+              alt="Avatar image"
+              height="32"
+              width="32"
+              src="https://yt3.ggpht.com/8-osdZGYklkPe6dY-AWT8luQ7BTk48GfixHK33SBdJDtMUF2Ggvw8B4D_UmMiLfwnf3Xu0hbfg=s88-c-k-c0x00ffffff-no-rj"
+            />
+          </button>
+        </div>
+      </header>
+      <div class="main">
+        <aside class="main__aside">
+          <div class="side-home divider">
+            <button class="side-buttons">
+              <img src="./assets/sidebar/home.svg" alt="home" />
+              <span>Home</span>
+            </button>
+            <button class="side-buttons">
+              <img src="./assets/sidebar/shorts.svg" alt="" />
+              <span>Shorts</span>
+            </button>
+          </div>
+          <div class="subscription divider margin-sidebarcategories">
+            <button class="side-buttons">
+              <span class="category-title">Subscriptions</span>
+              <img class="arrowitem" src="./assets/sidebar/arrow.svg" alt="" />
+            </button>
+            <button class="side-buttons">
+              <img
+                src="https://picsum.photos/24/24?random=1"
+                alt="Random image"
+              />
+              <span>DevChannel</span>
+            </button>
+            <button class="side-buttons">
+              <img
+                src="https://picsum.photos/24/24?random=2"
+                alt="Random image"
+              />
+              <span>DevMedia</span>
+            </button>
+            <button class="side-buttons">
+              <img
+                src="https://picsum.photos/24/24?random=3"
+                alt="Random image"
+              />
+              <span>Devlices</span>
+            </button>
+            <button class="side-buttons">
+              <img
+                src="https://picsum.photos/24/24?random=4"
+                alt="Random image"
+              />
+              <span>DeviantArt</span>
+            </button>
+          </div>
+          <div class="you divider margin-sidebarcategories">
+            <button class="side-buttons">
+              <span class="category-title">You</span>
+              <img class="arrowitem" src="./assets/sidebar/arrow.svg" alt="" />
+            </button>
+            <button class="side-buttons">
+              <img src="./assets/sidebar/channel.svg" alt="Your Channel" />
+              <span>Your channel</span>
+            </button>
+            <button class="side-buttons">
+              <img src="./assets/sidebar/history.svg" alt="History" />
+              <span>History</span>
+            </button>
+            <button class="side-buttons">
+              <img src="./assets/sidebar/playlist.svg" alt="Playlists" />
+              <span>Playlists</span>
+            </button>
+            <button class="side-buttons">
+              <img src="./assets/sidebar/watchlater.svg" alt="Watch later" />
+              <span>Watch later</span>
+            </button>
+            <button class="side-buttons">
+              <img src="./assets/sidebar/liked.svg" alt="Liked videos" />
+              <span>Liked videos</span>
+            </button>
+            <button class="side-buttons">
+              <img src="./assets/sidebar/yourvideos.svg" alt="Your videos" />
+              <span>Your videos</span>
+            </button>
+            <button class="side-buttons">
+              <img src="./assets/sidebar/downloads.svg" alt="Downloads" />
+              <span>Downloads</span>
+            </button>
+          </div>
+          <div class="premium divider margin-sidebarcategories">
+            <h3 class="title-nobutton">More from YouTube</h3>
+            <button class="side-buttons">
+              <img src="./assets/sidebar/premium.svg" alt="YouTube Premium" />
+              <span>YouTube Premium</span>
+            </button>
+            <button class="side-buttons">
+              <img src="./assets/sidebar/music.svg" alt="YouTube Music" />
+              <span>YouTube Music</span>
+            </button>
+            <button class="side-buttons">
+              <img src="./assets/sidebar/kids.svg" alt="YouTube Kids" />
+              <span>YouTube Kids</span>
+            </button>
+          </div>
+          <div class="explore divider margin-sidebarcategories">
+            <button class="side-buttons">
+              <img src="./assets/sidebar/explore-music.svg" alt="Music" />
+              <span>Music</span>
+            </button>
+            <button class="side-buttons">
+              <img src="./assets/sidebar/explore-movies.svg" alt="Movies" />
+              <span>Movies</span>
+            </button>
+            <button class="side-buttons">
+              <img src="./assets/sidebar/explore-live.svg" alt="Live" />
+              <span>Live</span>
+            </button>
+          </div>
+          <div class="report divider margin-sidebarcategories">
+            <button class="side-buttons">
+              <img
+                src="./assets/sidebar/report-history.svg"
+                alt="Report History"
+              />
+              <span>Report History</span>
+            </button>
+          </div>
+        </aside>
+        <div class="tab-content-wrapper">
+          <div class="tabs">
+            <button>All</button>
+            <button>Coding</button>
+            <button>HTML</button>
+            <button>Trends</button>
+            <button>Programação</button>
+            <button>Copa</button>
+            <button>Desenvolvimento</button>
+            <button>Data</button>
+            <button>Novidades</button>
+            <button>Gaming</button>
+            <button>Netflix</button>
+            <button>Cozinha</button>
+          </div>
+          <div class="main__content">
+            <div class="cards">
+              <img src="https://picsum.photos/400/300?random=31" alt="" />
+              <div class="info-video-wrapper">
+                <div class="channel-text-wrapper">
+                  <img
+                    src="https://picsum.photos/36/36?random=7"
+                    alt="Random image"
+                  />
+                  <div class="info-video">
+                    <h2>O que fazer quando não sei o que fazer?</h2>
+                    <span class="small-sized-text">CoachFuleiro</span>
+                    <div class="small-info-video">
+                      <span class="views-info small-sized-text">10k views</span>
+                      <span class="published-info small-sized-text">10 hours ago</span>
+                    </div>
+                  </div>
+                </div>
+                <button class="dots-button">
+                  <img class="dots" src="./assets/main/dots.svg" alt="" />
+                </button>
+              </div>
+            </div>
+            <div class="cards">
+              <img src="https://picsum.photos/400/300?random=36" alt="" />
+              <div class="info-video-wrapper">
+                <div class="channel-text-wrapper">
+                  <img
+                    src="https://picsum.photos/36/36?random=18"
+                    alt="Random image"
+                  />
+                  <div class="info-video">
+                    <h2>Como entender a mente feminina - parte 25</h2>
+                    <span class="small-sized-text">Beta Caroteno</span>
+                    <div class="small-info-video">
+                      <span class="views-info small-sized-text">8.4K views</span>
+                      <span class="published-info small-sized-text">5 hours ago</span>
+                    </div>
+                  </div>
+                </div>
+                <button class="dots-button">
+                  <img class="dots" src="./assets/main/dots.svg" alt="" />
+                </button>
+              </div>
+            </div>
+            <div class="cards">
+              <img src="https://picsum.photos/400/300?random=33" alt="" />
+              <div class="info-video-wrapper">
+                <div class="channel-text-wrapper">
+                  <img
+                    src="https://picsum.photos/36/36?random=2"
+                    alt="Random image"
+                  />
+                  <div class="info-video">
+                    <h2>Messi GOAT - Highlights</h2>
+                    <span class="small-sized-text">CazéTV</span>
+                    <div class="small-info-video">
+                      <span class="views-info small-sized-text">100K views</span>
+                      <span class="published-info small-sized-text">3 hours ago</span>
+                    </div>
+                  </div>
+                </div>
+                <button class="dots-button">
+                  <img class="dots" src="./assets/main/dots.svg" alt="" />
+                </button>
+              </div>
+            </div>
+            <div class="cards">
+              <img src="https://picsum.photos/400/300?random=32" alt="" />
+              <div class="info-video-wrapper">
+                <div class="channel-text-wrapper">
+                  <img
+                    src="https://picsum.photos/36/36?random=1"
+                    alt="Random image"
+                  />
+                  <div class="info-video">
+                    <h2>1 + 1 = 3?</h2>
+                    <span class="small-sized-text">MatematicaFull</span>
+                    <div class="small-info-video">
+                      <span class="views-info small-sized-text">55K views</span>
+                      <span class="published-info small-sized-text">a week ago</span>
+                    </div>
+                  </div>
+                </div>
+                <button class="dots-button">
+                  <img class="dots" src="./assets/main/dots.svg" alt="" />
+                </button>
+              </div>
+            </div>
+            <div class="cards">
+              <img src="https://picsum.photos/400/300?random=4" alt="" />
+              <div class="info-video-wrapper">
+                <div class="channel-text-wrapper">
+                  <img
+                    src="https://picsum.photos/36/36?random=20"
+                    alt="Random image"
+                  />
+                  <div class="info-video">
+                    <h2>Podcast 05: Sujiro Kifuja</h2>
+                    <span class="small-sized-text">PodcastNews</span>
+                    <div class="small-info-video">
+                      <span class="views-info small-sized-text">504K views</span>
+                      <span class="published-info small-sized-text">22 hours ago</span>
+                    </div>
+                  </div>
+                </div>
+                <button class="dots-button">
+                  <img class="dots" src="./assets/main/dots.svg" alt="" />
+                </button>
+              </div>
+            </div>
+            <div class="cards">
+              <img src="https://picsum.photos/400/300?random=14" alt="" />
+              <div class="info-video-wrapper">
+                <div class="channel-text-wrapper">
+                  <img
+                    src="https://picsum.photos/36/36?random=22"
+                    alt="Random image"
+                  />
+                  <div class="info-video">
+                    <h2>Lugares para visitar antes de morrer</h2>
+                    <span class="small-sized-text">TripBus</span>
+                    <div class="small-info-video">
+                      <span class="views-info small-sized-text">44K views</span>
+                      <span class="published-info small-sized-text">9 hours ago</span>
+                    </div>
+                  </div>
+                </div>
+                <button class="dots-button">
+                  <img class="dots" src="./assets/main/dots.svg" alt="" />
+                </button>
+              </div>
+            </div>
+            <div class="cards">
+              <img src="https://picsum.photos/400/300?random=55" alt="" />
+              <div class="info-video-wrapper">
+                <div class="channel-text-wrapper">
+                  <img
+                    src="https://picsum.photos/36/36?random=42"
+                    alt="Random image"
+                  />
+                  <div class="info-video">
+                    <h2>Vlog: Caminhando por Bangladesh</h2>
+                    <span class="small-sized-text">MochileiroBR</span>
+                    <div class="small-info-video">
+                      <span class="views-info small-sized-text">8.4K views</span>
+                      <span class="published-info small-sized-text">4 hours ago</span>
+                    </div>
+                  </div>
+                </div>
+                <button class="dots-button">
+                  <img class="dots" src="./assets/main/dots.svg" alt="" />
+                </button>
+              </div>
+            </div>
+            <div class="cards">
+              <img src="https://picsum.photos/400/300?random=19" alt="" />
+              <div class="info-video-wrapper">
+                <div class="channel-text-wrapper">
+                  <img
+                    src="https://picsum.photos/36/36?random=9"
+                    alt="Random image"
+                  />
+                  <div class="info-video">
+                    <h2>C Programming Language - Intro to Computer Science</h2>
+                    <span class="small-sized-text">FreeCodeCamp</span>
+                    <div class="small-info-video">
+                      <span class="views-info small-sized-text">1M views</span>
+                      <span class="published-info small-sized-text">2 years ago</span>
+                    </div>
+                  </div>
+                </div>
+                <button class="dots-button">
+                  <img class="dots" src="./assets/main/dots.svg" alt="" />
+                </button>
+              </div>
+            </div>
+            <div class="cards">
+              <img src="https://picsum.photos/400/300?random=5" alt="" />
+              <div class="info-video-wrapper">
+                <div class="channel-text-wrapper">
+                  <img
+                    src="https://picsum.photos/36/36?random=6"
+                    alt="Random image"
+                  />
+                  <div class="info-video">
+                    <h2>Making a simple slingshot</h2>
+                    <span class="small-sized-text">SlingShot Channel</span>
+                    <div class="small-info-video">
+                      <span class="views-info small-sized-text">4K views</span>
+                      <span class="published-info small-sized-text">2 hours ago</span>
+                    </div>
+                  </div>
+                </div>
+                <button class="dots-button">
+                  <img class="dots" src="./assets/main/dots.svg" alt="" />
+                </button>
+              </div>
+            </div>
+            <div class="cards">
+              <img src="https://picsum.photos/400/300?random=7" alt="" />
+              <div class="info-video-wrapper">
+                <div class="channel-text-wrapper">
+                  <img
+                    src="https://picsum.photos/36/36?random=11"
+                    alt="Random image"
+                  />
+                  <div class="info-video">
+                    <h2>The basics of BASIC, the programming language of the 1980s</h2>
+                    <span class="small-sized-text">The 8-Bit Guy</span>
+                    <div class="small-info-video">
+                      <span class="views-info small-sized-text">8.4K views</span>
+                      <span class="published-info small-sized-text">9 years ago</span>
+                    </div>
+                  </div>
+                </div>
+                <button class="dots-button">
+                  <img class="dots" src="./assets/main/dots.svg" alt="" />
+                </button>
+              </div>
+            </div>
+            <div class="cards">
+              <img src="https://picsum.photos/400/300?random=3" alt="" />
+              <div class="info-video-wrapper">
+                <div class="channel-text-wrapper">
+                  <img
+                    src="https://picsum.photos/36/36?random=12"
+                    alt="Random image"
+                  />
+                  <div class="info-video">
+                    <h2>Aprendendo a programar - Aula 01</h2>
+                    <span class="small-sized-text">Prof Noob</span>
+                    <div class="small-info-video">
+                      <span class="views-info small-sized-text">8.4K views</span>
+                      <span class="published-info small-sized-text">1 hour ago</span>
+                    </div>
+                  </div>
+                </div>
+                <button class="dots-button">
+                  <img class="dots" src="./assets/main/dots.svg" alt="" />
+                </button>
+              </div>
+            </div>
+            <div class="cards">
+              <img src="https://picsum.photos/400/300?random=37" alt="" />
+              <div class="info-video-wrapper">
+                <div class="channel-text-wrapper">
+                  <img
+                    src="https://picsum.photos/36/36?random=25"
+                    alt="Random image"
+                  />
+                  <div class="info-video">
+                    <h2>Best CR7 dribbles and goals</h2>
+                    <span class="small-sized-text">HighlightTV</span>
+                    <div class="small-info-video">
+                      <span class="views-info small-sized-text">8.4K views</span>
+                      <span class="published-info small-sized-text">2 years ago</span>
+                    </div>
+                  </div>
+                </div>
+                <button class="dots-button">
+                  <img class="dots" src="./assets/main/dots.svg" alt="" />
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
 </html>
